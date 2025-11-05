@@ -1,33 +1,34 @@
-=== TOON vs JSON Token Efficiency ===
+=== TOON vs JSON Token Efficiency (official JS encoder) ===
 
-JSON total tokens: 142
-TOON total tokens: 150
-TOON saved ~-5.63% tokens
+JSON tokens: 164
+TOON tokens: 140
+TOON saved ~14.63% tokens
 
 === JSON Output ===
-The dataset contains information about users, including their IDs, names, and roles. 
+The dataset contains information about two users, detailing their identifiers, names, and roles. 
 
-### Summary:
+**Summary:**
+- Total users: 2
+
+**User Roles:**
+1. Admin
+2. User
+
+**User Details:**
+1. Alice (ID: 1) - Role: Admin
+2. Bob (ID: 2) - Role: User
+
+=== TOON Output ===
+The dataset contains information about users with the following attributes: id, name, and role. 
+
+Here is a summary of the dataset:
+
 - Total number of users: 2
-- Users:
-  1. Alice - Role: admin
-  2. Bob - Role: user
+- User details:
+  1. ID: 1, Name: Alice, Role: admin
+  2. ID: 2, Name: Bob, Role: user
 
 ### User Roles:
 1. admin
 2. user
-
-=== TOON Output ===
-The dataset contains information about users with the following structure: each entry includes a user ID, name, and role. 
-
-Here’s a summary of the data:
-
-- **Total Users**: 2
-- **User Details**:
-  1. ID: 1, Name: Alice, Role: admin
-  2. ID: 2, Name: Bob, Role: user
-
-**List of User Roles**:
-- admin
-- user
 
