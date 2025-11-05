@@ -148,4 +148,4 @@ with open("model_results.txt", "w") as f:
     f.write("=== JSON Output ===\n" + json_result["summary"] + "\n\n")
     f.write("=== TOON Output ===\n" + toon_result["summary"] + "\n\n")
 
-print("✅ Results saved to 'model_results_official.txt' and chart saved as 'actual_token_usage_comparison_official.png'")
+print("✅ Results saved to 'model_results.txt' and chart saved as 'token_comparison_chart.png'")
