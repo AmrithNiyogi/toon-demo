@@ -104,6 +104,7 @@ You’ll get:
 toon-token-efficiency-demo/
 │
 ├── toon_demo.py   # Main script
+├── generate_toon.js # To call the toon library
 ├── requirements.txt         # Dependencies
 └── README.md                # Documentation
 ```
