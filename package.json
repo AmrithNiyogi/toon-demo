@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@toon-format/toon": "^0.7.3"
+  },
+  "name": "toon-demo",
+  "version": "1.0.0",
+  "description": "This project demonstrates how **TOON (Token-Oriented Object Notation)**, created by   [Johann Schopplich](https://github.com/johannschopplich/toon), can significantly reduce token usage when working with **Large Language Models (LLMs)** compared to traditional JSON.",
+  "main": "generate_toon.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmrithNiyogi/toon-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AmrithNiyogi/toon-demo/issues"
+  },
+  "homepage": "https://github.com/AmrithNiyogi/toon-demo#readme"
+}
